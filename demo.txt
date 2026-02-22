@@ -1,0 +1,14 @@
+Practical 2 - Set B - 129
+
+Name: Dhruv Tandel
+Subject: Git and GitHub Practical
+
+Objective:
+To create a simple project and upload it to GitHub.
+
+Description:
+This is a sample text file created for Practical 2.
+The file is uploaded using GitHub web interface.
+
+Conclusion:
+Successfully created and uploaded the project to GitHub.
